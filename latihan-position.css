@@ -1,0 +1,106 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .box {
+            width: 100%;
+            height: 1000px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        /* Kotak Navigasi */
+        .box1 {
+            background: navy;
+            height: 60px;
+            justify-content: space-around;
+        }
+
+        .box1 nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .box1 nav ul li {
+            display: inline;
+        }
+
+        .box1 nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Kotak Hero */
+        .box2 {
+            background: maroon;
+            flex-direction: column;
+            font-size: 24px;
+        }
+
+        /* Kotak Body */
+        .box3 {
+            background: limegreen;
+            height: auto;
+            min-height: 300px;
+            flex-direction: column;
+            padding: 20px;
+            color: black;
+            align-items: flex-start;
+        }
+
+       
+    
+        .kotak1 {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            background: white;
+        }
+
+        .kotak2 {
+            width: 80px;
+            height: 80px;
+            background: cornflowerblue;
+            color: white;
+            font-size: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+        }
+       
+        .kotak3 {
+        background: black;
+        color: white;
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.9rem;
+        margin-top: 40px;
+       }
+
+       .box4 {
+        opacity: 0,8;
+       }
+
